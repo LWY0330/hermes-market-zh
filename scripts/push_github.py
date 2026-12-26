@@ -13,6 +13,11 @@ HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 EXCLUDE_DIRS = {'.git', 'dist', '__pycache__'}
 
 
+def excluded_dir(name: str) -> bool:
+    """隐藏的 git 备份目录（.git-local-backup 等）也不推。"""
+    return name in EXCLUDE_DIRS or name.startswith('.git')
+
+
 def call(token, method, path, body=None, timeout=120):
     req = urllib.request.Request('https://api.github.com' + path, method=method,
         data=(json.dumps(body).encode() if body is not None else None),
@@ -32,7 +37,7 @@ def main():
 
     files = []
     for dirpath, dirnames, filenames in os.walk(HERE):
-        dirnames[:] = [d for d in dirnames if d not in EXCLUDE_DIRS]
+        dirnames[:] = [d for d in dirnames if not excluded_dir(d)]
         for fn in filenames:
             if fn.endswith('.pyc') or fn == '.DS_Store':
                 continue
