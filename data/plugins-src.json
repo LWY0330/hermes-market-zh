@@ -1,0 +1,210 @@
+{
+ "proof-finder": {
+  "sha1": "d4491b8a0646f99c64074d9ba4a03612cd0c655f",
+  "tier": "official"
+ },
+ "nvidia-nvflare": {
+  "sha1": "4df5e7e5656ec3f8226074bd45cd7fd5a3317fab",
+  "tier": "verified"
+ },
+ "accent-picker": {
+  "sha1": "25f2cd0f5d5b718b1d2bba26759326d198e68532",
+  "tier": "official"
+ },
+ "langfuse": {
+  "sha1": "0937aaae41f01a537a1156d036849284605a5fc8",
+  "tier": "official"
+ },
+ "reka-provider": {
+  "sha1": "c054162c052ea5c6f3c018c5c22ef96d92c06e2a",
+  "tier": "verified"
+ },
+ "nvidia-bionemo": {
+  "sha1": "951f54d362edfc2f92aff83f1e75cc5154b5ff12",
+  "tier": "verified"
+ },
+ "stream-platform": {
+  "sha1": "8459891d82a7467992199e9b513c702595a9cbf7",
+  "tier": "verified"
+ },
+ "touchdesigner": {
+  "sha1": "5a2a599bca11e96dbc6f53b4366deef49d98692f",
+  "tier": "official"
+ },
+ "together": {
+  "sha1": "584e99e2cad623759a5e443b8e08087910acbc92",
+  "tier": "verified"
+ },
+ "mcp-serve": {
+  "sha1": "f25df085c27cf5d73bc5444cc1185164d6001504",
+  "tier": "official"
+ },
+ "teams-pipeline": {
+  "sha1": "d9e4f7ff4bab0609cd3d1917b58a0b81093aa16b",
+  "tier": "official"
+ },
+ "camofox": {
+  "sha1": "b1c20e2a8b073b173dc5f900991fd0e452c1efad",
+  "tier": "official"
+ },
+ "homeassistant": {
+  "sha1": "66c677696fb8b91d759b8e006918a66235de7d65",
+  "tier": "official"
+ },
+ "weixin": {
+  "sha1": "7aa11e234228eb9007430f9c6811a415cc0733cf",
+  "tier": "official"
+ },
+ "spotify": {
+  "sha1": "e2d5775e81ac83d5049a266bce1e0955f3dc1dc3",
+  "tier": "official"
+ },
+ "tavily-plugin": {
+  "sha1": "6c4b556afb5b1e6f5df0c921864ecb05ddcd96f4",
+  "tier": "verified"
+ },
+ "elevenlabs-sound-effects": {
+  "sha1": "fdccca3ed9cb6aa30e40c1fa261167463e3fa9fa",
+  "tier": "official"
+ },
+ "adaption": {
+  "sha1": "18e834c23088aa9e5cfdd9fde7166d710bf44e6c",
+  "tier": "verified"
+ },
+ "obsidian": {
+  "sha1": "92497fe022cac4dc2dc043aa8068b85479c3161b",
+  "tier": "verified"
+ },
+ "nvidia-app": {
+  "sha1": "83e7a520d5ad7d88ea7ac05462f174cf72256695",
+  "tier": "verified"
+ },
+ "bubblewrap": {
+  "sha1": "172f24a1cfb3500ffd83a6f6ea6e2ca2133b0271",
+  "tier": "official"
+ },
+ "meshy": {
+  "sha1": "c953b6a8ffccd71940b20b97b87f2c440c1042f4",
+  "tier": "official"
+ },
+ "nvidia-switchyard": {
+  "sha1": "97b0b5343b5047de5a290fe2a197f22cf1a1772c",
+  "tier": "verified"
+ },
+ "nvidia-tao-toolkit": {
+  "sha1": "05623717d86b8ee387c9e1477e7ada58e2fa7f3d",
+  "tier": "verified"
+ },
+ "qqbot": {
+  "sha1": "c5420751e0722192a20052ebfe69dc5e6e1cdea8",
+  "tier": "official"
+ },
+ "hermes-security": {
+  "sha1": "dfc3dc640bd416f82bb177432fb6fdbf2bafde3b",
+  "tier": "official"
+ },
+ "hermes-mobile-app-connector": {
+  "sha1": "d8d9742c38171dfe9383a682bf19c546286d5b3c",
+  "tier": "official"
+ },
+ "snyk": {
+  "sha1": "09a3eadef81ccbf798f128eb5864e4989da11e7e",
+  "tier": "official"
+ },
+ "pay": {
+  "sha1": "e063b667a2f4e5224296967cb31b63c5043f34f7",
+  "tier": "verified"
+ },
+ "nvidia-skills": {
+  "sha1": "d7d81b81540f399ca4d69392068f446db6998479",
+  "tier": "verified"
+ },
+ "coreweave": {
+  "sha1": "d308cc8645fdec7cb6ffb908de9fa82f7111de64",
+  "tier": "verified"
+ },
+ "rea": {
+  "sha1": "e921aff15796a35cd28f7ef25c17a70bb709f042",
+  "tier": "official"
+ },
+ "cua-spaces": {
+  "sha1": "06c9d37bea0c6680d7db7f66554d0fa0a1dd7488",
+  "tier": "verified"
+ },
+ "advanced-delegation": {
+  "sha1": "145da47b9468e3394dceaf649118a37d4ab3e3ca",
+  "tier": "official"
+ },
+ "pay-cli": {
+  "sha1": "d81dc96d8d924a76d5bae0c9cf9029265427b585",
+  "tier": "verified"
+ },
+ "blender": {
+  "sha1": "40d916069fcaf787acc71ee3a64c01d068ece5e9",
+  "tier": "official"
+ },
+ "feishu": {
+  "sha1": "5bfeca30536eb72a9ca25956b51c8072930a7d06",
+  "tier": "official"
+ },
+ "claude-subscription-directsdk": {
+  "sha1": "690e9f93a3d05d781a1fd81688aa0f382086f78d",
+  "tier": "official"
+ },
+ "tinyfish": {
+  "sha1": "b693262219f493434cac4fcb0e4eb92cfc9eeaa3",
+  "tier": "verified"
+ },
+ "apify": {
+  "sha1": "b8e06472f43c5b66f70a3ee3df8c57bd5a8c4257",
+  "tier": "verified"
+ },
+ "singularity": {
+  "sha1": "23c3dc10dd8d5a249304d9835c6cfd0f84d995c2",
+  "tier": "official"
+ },
+ "google": {
+  "sha1": "7195e77da9a55ef5d2680be947bb88e0d5dfbd9f",
+  "tier": "official"
+ },
+ "tripo": {
+  "sha1": "29818cfd2fe9dff2fe7398bf73d1911732138a15",
+  "tier": "verified"
+ },
+ "hermes-memory-wiki": {
+  "sha1": "092f4a583c4f349f2335b6285d491d9864af25ea",
+  "tier": "official"
+ },
+ "nvidia-compass": {
+  "sha1": "0aee68faf092b159f36f167e2121c65923367e9e",
+  "tier": "verified"
+ },
+ "google-meet": {
+  "sha1": "536b079cde4d4a12477c19219fb32bd4098bbf49",
+  "tier": "official"
+ },
+ "agent-importers": {
+  "sha1": "6e8242241a9ce45f3886770b021e62d015c23644",
+  "tier": "official"
+ },
+ "openshell": {
+  "sha1": "29af6759f8a6ed8947cb26e6cc2c0cc65513284b",
+  "tier": "verified"
+ },
+ "nvidia-broadcast": {
+  "sha1": "4e7809f8bb3c0a3ea471745e807118b4628cebec",
+  "tier": "verified"
+ },
+ "fish-audio": {
+  "sha1": "ead63074c16309c4970409bfee08287c4be120a3",
+  "tier": "verified"
+ },
+ "elevenlabs-music": {
+  "sha1": "262da277da8df9e063ebfc41df8a0aa6fa37fa2a",
+  "tier": "official"
+ },
+ "xchat": {
+  "sha1": "5696dc78cecb8375e4fff675168ca286a58d46dc",
+  "tier": "official"
+ }
+}

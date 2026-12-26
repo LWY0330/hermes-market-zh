@@ -1,0 +1,113 @@
+# hermes-market-zh — Hermes Market（桌面端）简体中文补齐包。
+# 只包含 Hermes 内置 zh 缺失 / Market 页面用到的词条；其余词条沿用内置中文。
+# 函数型词条按位置占位符书写：{0} {1} …
+catalog:
+  filtersActive: "筛选（生效 {0} 项）"
+  sortedBy: "排序：{0}"
+  updatesFilter: "可更新 {0}"
+  updateAllCount: "全部更新（{0}）"
+  tier: "层级"
+  previousSlide: "上一张精选"
+  nextSlide: "下一张精选"
+  slideOf: "第 {0} 张，共 {1} 张"
+  tierLabels:
+    official: "官方"
+    verified: "认证"
+    community: "社区"
+  tiers:
+    official:
+      title: "官方插件"
+      blurb: "由 Nous Research 构建并维护。"
+    verified:
+      title: "认证插件"
+      blurb: "来自该集成的开发公司，经 Nous 认证。"
+  moreToExplore: "更多探索"
+  moreToExploreBlurb: "目录中更多小而美的分类，都在这里。"
+  skillsFor: "适用于 {0} 的技能。"
+  discoverKind: "发现{0}"
+  developer:
+    heading: "开发者模式"
+    title: "为 Hermes 开发"
+    pitch: "做了工具、连接器、插件或 Mod？"
+    pitchFollowUp: "想做但不知道从哪下手？"
+    submit: "提交 Mod"
+    docs: "开发者文档"
+  toolsets:
+    mostUsed: "最常用"
+    mostUsedBlurb: "该配置下 Hermes 最常使用的工具集。"
+    essentials: "基础必备"
+    essentialsBlurb: "大多数 Hermes 工作都依赖这些。"
+    toolCount: "{0} 个工具"
+    callCount: "{0} 次调用"
+    themes:
+      work:
+        label: "浏览、办公与自动化"
+        blurb: "操控浏览器和桌面、编辑文件、运行代码、安排任务。"
+      create:
+        label: "看、听与创作"
+        blurb: "查看图片和视频、转写语音、生成媒体。"
+      recall:
+        label: "记忆与知识"
+        blurb: "Hermes 记住的内容，以及可搜索的技能和历史记录。"
+      connect:
+        label: "连接与触达"
+        blurb: "账号、其他智能体、智能家居，以及网页之外的搜索。"
+      more:
+        label: "更多工具"
+        blurb: "该配置可以开启的其他一切。"
+skills:
+  plugins:
+    pluginOptions: "插件选项"
+    updatesSection: "更新"
+    autoUpdateHint: "启动时自动更新"
+    localFilesSection: "本地文件"
+    reloadLocalPlugins: "重新加载本地插件"
+    reloadLocalPluginsHint: "重新读取磁盘上的手动修改"
+    toolsetOn: "已为 {1} 启用 {0} 的智能体工具"
+    toolsetOff: "已为 {1} 停用 {0} 的智能体工具"
+    toolsetToggleFailed: "无法切换 {0} 的智能体工具；桌面端面板保持不变"
+    serverStates:
+      connected: "已连接"
+      app_not_running: "应用未运行"
+      hermes_not_connected: "缺少 MCP 连接"
+      endpoint_unavailable: "端点不可用"
+      no_interactive_session: "无交互会话"
+      version_too_old: "版本过旧"
+      missing_app: "缺少应用"
+      unsupported_gpu: "不支持该 GPU"
+      unknown: "状态未知"
+    updateConsentTitle: "{0} 请求更多权限"
+    updateConsentBody: "{0} 的新目录版本（{1}）新增了已安装版本没有的权限面。仅当你信任这些权限时才应用："
+    updateConsentConfirm: "应用更新"
+    updateScanTitle: "安全扫描标记了 {0}"
+    updateScanBody: "对 {0} 的更新结论为「注意」（{1} 项发现）。每次更新都会经过扫描。仅当你信任来源时才应用："
+    updateScanMore: "+ 另外 {0} 项"
+    updateScanConfirm: "仍然更新"
+    updateScanBlocked: "安全扫描阻止了对 {0} 的更新（危险结论），无法覆盖。"
+    updatedGit: "{0} 已更新到最新提交。"
+    settingsToggle: "设置：{0}"
+    settingsForm:
+      save: "保存设置"
+      saved: "{0} 设置已保存。"
+      saveFailed: "无法保存 {0} 的设置"
+      required: "必填"
+      optional: "（可选）"
+      secretSet: "••••••••（已设置）"
+      secretStoredAs: "已作为 {0} 保存在该配置的 .env 中，不会写入 config.yaml；留空则保留当前值。"
+  hub:
+    installBlockedTitle: "无法安装 {0}"
+    installBlockedMessage: "安全扫描标记了 {0} 项需要审查{1}。请在决定是否信任作者之前先查看扫描结果。"
+    viewScan: "查看扫描结果"
+    openLog: "打开日志"
+assistant:
+  catalogInstall:
+    requiresHermes: "Hermes {0}"
+    envVar: "{0} 环境变量"
+    phase:
+      downloading: "正在下载…"
+      python_packages: "正在安装 Python 包…"
+      loading_tools: "正在加载工具…"
+    serverNotConnected: "MCP 服务器 {0} 未连接{1}"
+    notEnabled: "已安装但未启用"
+    missingEnv: "设置 {0} 以完成配置"
+    alreadyInstalled: "已安装，保持原样"

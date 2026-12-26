@@ -1,0 +1,13 @@
+name: hermes-market-zh
+version: 0.1.0
+description: >-
+  Hermes Market 简体中文语言包 — 补齐桌面端「Hermes 市场」（Capabilities）缺失的中文界面词条。
+  纯文本语言包，无代码、无网络。
+author: lwy
+license: MIT
+tags: [i18n, language-pack, chinese]
+requires_hermes: ">=1.0"
+provides_locales:
+  - id: zh
+    endonym: 简体中文
+    rtl: false

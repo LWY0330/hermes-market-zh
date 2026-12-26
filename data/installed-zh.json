@@ -1,0 +1,46 @@
+{
+  "disk-cleanup": {
+    "name": "磁盘清理",
+    "description": "自动追踪并清理 Hermes 会话期间产生的临时文件（测试脚本、临时输出、定时任务日志）。通过插件钩子运行，无需智能体操作。"
+  },
+  "security-guidance": {
+    "name": "安全指引",
+    "description": "当写入的新内容包含已知危险模式（pickle.load、yaml.load、eval(、os.system、dangerouslySetInnerHTML、verify=False、ECB、XXE、GitHub Actions 注入等）时，在文件写入类工具结果后追加安全警告。内置 25 条正则/子串规则，移植自 Anthropic 的 claude-plugins-official（Apache-2.0 许可）。非阻断式：文件仍会写入，警告会随下一轮工具结果返回给模型，便于其自行修正。"
+  },
+  "kanban": {
+    "name": "看板",
+    "description": "多智能体任务看板——看板页面、侧边栏入口，以及状态栏里实时显示的在办数量。"
+  },
+  "desktop:kanban": {
+    "name": "看板",
+    "description": "多智能体任务看板——看板页面、侧边栏入口，以及状态栏里实时显示的在办数量。"
+  },
+  "radio": {
+    "name": "电台",
+    "description": "免费网络电台：可置顶电台、搜索电台，还有随音频律动的波形。"
+  },
+  "desktop:radio": {
+    "name": "电台",
+    "description": "免费网络电台：可置顶电台、搜索电台，还有随音频律动的波形。"
+  },
+  "hermes-bots": {
+    "name": "机器人",
+    "description": "机器人模式——每个智能体一个独立聊天窗口，支持头像、例程、群聊以及机器人之间的消息互通。随应用内置；不需要可在此关闭。"
+  },
+  "desktop:hermes-bots": {
+    "name": "机器人",
+    "description": "机器人模式——每个智能体一个独立聊天窗口，支持头像、例程、群聊以及机器人之间的消息互通。随应用内置；不需要可在此关闭。"
+  },
+  "hermes-token-speed": {
+    "name": "Token 速度",
+    "description": "Hermes 桌面端状态栏的实时解码速度（tokens/秒）：模型流式输出时按 1 秒滑动窗口统计；解码秒数不含工具执行时间；不计入界面加载动画帧；记录首个 token 延迟（TTFT）；回合结束时用提供方给出的权威用量校准累计总量。仅桌面端（desktop/plugin.js）；不含智能体工具、钩子、中间件或环境变量。"
+  },
+  "token-speed": {
+    "name": "Token 速度",
+    "description": "Hermes 桌面端状态栏的实时解码速度（tokens/秒）：模型流式输出时按 1 秒滑动窗口统计；解码秒数不含工具执行时间；不计入界面加载动画帧；记录首个 token 延迟（TTFT）；回合结束时用提供方给出的权威用量校准累计总量。仅桌面端（desktop/plugin.js）；不含智能体工具、钩子、中间件或环境变量。"
+  },
+  "desktop:token-speed": {
+    "name": "Token 速度",
+    "description": "Hermes 桌面端状态栏的实时解码速度（tokens/秒）：模型流式输出时按 1 秒滑动窗口统计；解码秒数不含工具执行时间；不计入界面加载动画帧；记录首个 token 延迟（TTFT）；回合结束时用提供方给出的权威用量校准累计总量。仅桌面端（desktop/plugin.js）；不含智能体工具、钩子、中间件或环境变量。"
+  }
+}

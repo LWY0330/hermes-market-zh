@@ -1,0 +1,3 @@
+# hermes-market-zh 只覆盖桌面端（zh.desktop.yaml）。
+# 声明了 provides_locales: zh 就必须带一份 locales/zh.yaml，这里留空（全部沿用 Hermes 内置中文）。
+{}
