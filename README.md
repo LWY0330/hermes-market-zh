@@ -56,8 +56,8 @@ python3 scripts/sync_catalog.py --translate --build     # 翻译后直接重建�
 
 ## 分享
 
-- 推 GitHub：`git init && git add -A && git commit -m init && gh repo create hermes-market-zh --public --source=. --push`
-- 别人使用：`git clone <仓库地址> ~/hermes-market-zh && cd ~/hermes-market-zh && ./install.sh`
+- 推 GitHub：`git init && git add -A && git commit -m init && gh repo create hermes-market-zh --public --source=. --push`（国内 git 协议连不上时用 `python3 scripts/push_github.py`，走 GitHub API）
+- 别人使用：`git clone https://github.com/LWY0330/hermes-market-zh ~/hermes-market-zh && cd ~/hermes-market-zh && ./install.sh`
 - 国内无代理下载：
   - Gitee 镜像：`git clone https://gitee.com/<你的>/hermes-market-zh ~/hermes-market-zh`（Gitee 支持“从 GitHub 导入仓库”一键建镜像）
   - 或直接用 zip：`dist/hermes-market-zh-0.1.0.zip`（解压后进目录跑 `./install.sh`）
