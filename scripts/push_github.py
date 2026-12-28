@@ -39,7 +39,7 @@ def main():
     for dirpath, dirnames, filenames in os.walk(HERE):
         dirnames[:] = [d for d in dirnames if not excluded_dir(d)]
         for fn in filenames:
-            if fn.endswith('.pyc') or fn == '.DS_Store':
+            if fn.endswith('.pyc') or fn == '.DS_Store' or fn.endswith('.partial.jsonl') or fn.endswith('.progress.log') or fn == 'bulk.log':
                 continue
             full = os.path.join(dirpath, fn)
             files.append((os.path.relpath(full, HERE), full))

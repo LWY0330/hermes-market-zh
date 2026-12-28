@@ -34,6 +34,10 @@ else
   die "补丁和当前 Hermes 版本对不上（可能刚执行过 hermes update）。请先更新本仓库的补丁，或手动检查。"
 fi
 
+# ---------- 2.5 生成中文词典 ----------
+say "→ 生成中文词典 catalog-zh.ts"
+python3 "$HERE/scripts/gen_catalog_zh.py" "$HERMES_ROOT"
+
 # ---------- 3. 选 Node >= 26 + pnpm ----------
 NODE_BIN=""
 for cand in "${NODE_BIN:-}" "$HOME/.hermes/tools"/node-*/bin; do
